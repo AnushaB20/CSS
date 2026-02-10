@@ -1,0 +1,20 @@
+.test{
+    color:blue;
+    background-color: yellow;
+    text-decoration: underline;
+    font-weight: 700;
+    text-overflow: clip;
+}
+#demo{
+    color: blue;
+    background-color: tomato;
+}
+p,span,a,h4,article{
+    color: red;
+    background-color: yellow;
+}
+
+*{
+    color:aqua;
+    background-color: orangered;
+}
