@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*descendent selector*/
+        #parent p
+        {
+            color: red;
+            background-color: yellow;
+        }
+        /*child selector*/
+        #parent > p{
+            color: teal;
+            background-color: rgb(red, green, blue);
+        }
+        /*adjacent sibling selector*/
+        #parent + p{
+            columns: blue;
+            background-color: yellowgreen;
+        }
+        /*general sibling selector*/
+        #parent ~ p{
+            color: blur;
+            background-color: palevioletred;
+        }
+    </style>
+</head>
+<body>
+    <div id="parent">
+        <p>para1</p>
+        <p>para2</p>
+        <select id="sectionblock">
+            <p>para3</p>
+            <p>para4</p>
+            <span>span tag</span>
+        </select>
+        <p>para5</p>
+    </div>
+    <p>para6</p>
+    <p>para7</p>
+    <p>para8</p>
+</body>
+</html>

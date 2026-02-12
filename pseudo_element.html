@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*anchor pseudo class*/
+        #anchorEle:link{
+            color: yellow;
+        }
+        #anchorEle:active{
+            color: brown;
+        }
+        #anchorEle:visited{
+            color:black;
+        }
+
+        /*hover*/
+        #divblock{
+            width: 250px;
+            height: 250PX;
+            background-color: aqua;
+            transition: all 1s ease;
+        }
+        #divblock:hover{
+            width: 350px;
+            height: 350PX;
+            background-color: tomato;
+            transition: all 1s ease;
+        }
+        /*focus*/
+        #inp:focus{
+            color: blue;
+            background-color: #ccc;
+            font-family: cursive;
+        }
+        /*first child*/
+        u1 li:first-child{
+            color: blue;
+            background-color: #ccc
+        }
+        div p:only-child
+        {
+            color:aqua;
+            background-color: yellowgreen;
+        }
+    </style>
+</head>
+<body>
+    <a  id="anchorEle "href="https://twitter">Twitter</a>
+
+    <div id="divblock">
+        div
+    </div>
+    <input type="text" id="imp">
+
+
+    <ul>
+        <li>list1</li>
+        <li>list2</li>
+        <li>list3</li>
+        <li>list4</li>
+        <li>list5</li>
+        <li>list6</li>
+        <li>list7</li>
+        <li>list8</li>
+        <li>list9</li>
+        <li>list10</li>
+    </ul>
+</body>
+</html>
