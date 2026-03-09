@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Menu Card</title>
+
+    <style>
+        body{
+            background-color: black;
+            font-family: Arial, Helvetica, sans-serif;
+            color: yellow;
+        }
+
+        h1{
+            text-align: center;
+            background-color: yellow;
+            color: black;
+            padding: 10px;
+            margin: 0;
+        }
+
+        .container{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 15px;
+            padding: 15px;
+        }
+
+        .box{
+            border: 3px solid gray;
+            padding: 10px;
+        }
+
+        .box h2{
+            background-color: black;
+            text-align: center;
+            margin: 0;
+            padding: 8px;
+            border: 2px solid gray;
+        }
+
+        .box img{
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            margin-top: 10px;
+            border: 2px solid gray;
+        }
+
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        th, td{
+            border: 1px solid gray;
+            padding: 6px;
+            text-align: left;
+        }
+
+        th{
+            background-color: black;
+        }
+
+        .price{
+            text-align: right;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>MENU CARD</h1>
+
+<div class="container">
+
+    <!-- PURE VEG -->
+    <div class="box">
+        <h2>PURE VEG</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJtCgTVkV7paxQH3mwer8el5wFy79LcmQjqA&s" alt="Pure Veg">
+        <table>
+            <tr><th>Menu</th><th>Price</th></tr>
+            <tr><td>Mutter Paneer</td><td class="price">200</td></tr>
+            <tr><td>Shahi Paneer</td><td class="price">220</td></tr>
+            <tr><td>Kajoo Masala</td><td class="price">220</td></tr>
+            <tr><td>Palak Paneer</td><td class="price">180</td></tr>
+            <tr><td>Veg Kolhapuri</td><td class="price">160</td></tr>
+            <tr><td>Dal Tadka</td><td class="price">150</td></tr>
+            <tr><td>Bhendi Fry</td><td class="price">170</td></tr>
+        </table>
+    </div>
+
+    <!-- BREADS -->
+    <div class="box">
+        <h2>BREAD'S</h2>
+        <img src="https://static.vecteezy.com/system/resources/thumbnails/074/459/317/small/classy-meal-presentation-for-gatherings-refined-dish-setup-featuring-sauces-and-finger-foods-photo.jpg" alt="Breads">
+        <table>
+            <tr><th>Menu</th><th>Price</th></tr>
+            <tr><td>Tandoori Roti</td><td class="price">20</td></tr>
+            <tr><td>Lachha Paratha</td><td class="price">30</td></tr>
+            <tr><td>Butter Naan</td><td class="price">25</td></tr>
+            <tr><td>Roomali Roti</td><td class="price">10</td></tr>
+            <tr><td>Aloo Paratha</td><td class="price">50</td></tr>
+            <tr><td>Plain Naan</td><td class="price">20</td></tr>
+            <tr><td>Garlic Naan</td><td class="price">30</td></tr>
+        </table>
+    </div>
+
+    <!-- NON VEG -->
+    <div class="box">
+        <h2>NON-VEG</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSmIyzySa56BTmBXiVyt5Ceu4aicN16J1Tppw&s" alt="Non Veg">
+        <table>
+            <tr><th>Menu</th><th>Price</th></tr>
+            <tr><td>Butter Chicken</td><td class="price">350</td></tr>
+            <tr><td>Kadai Chicken</td><td class="price">250</td></tr>
+            <tr><td>Chicken Curry</td><td class="price">300</td></tr>
+            <tr><td>Fish Curry</td><td class="price">400</td></tr>
+            <tr><td>Egg Curry</td><td class="price">150</td></tr>
+            <tr><td>Chicken Handi</td><td class="price">270</td></tr>
+            <tr><td>Prawns Fry</td><td class="price">450</td></tr>
+        </table>
+    </div>
+
+    <!-- RICE -->
+    <div class="box">
+        <h2>RICE</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGLsB_2d61dfQHIbbsnzdL_nBFZUQDSfK1Kg&s" alt="Rice">
+        <table>
+            <tr><th>Menu</th><th>Price</th></tr>
+            <tr><td>Jeera Rice</td><td class="price">130</td></tr>
+            <tr><td>Veg Pulao</td><td class="price">130</td></tr>
+            <tr><td>Plain Rice</td><td class="price">90</td></tr>
+            <tr><td>Biryani</td><td class="price">150</td></tr>
+            <tr><td>Tawa Pulao</td><td class="price">100</td></tr>
+            <tr><td>Paneer Pulao</td><td class="price">140</td></tr>
+            <tr><td>Mutter Pulao</td><td class="price">140</td></tr>
+            <tr><td>Chicken Pulao</td><td class="price">210</td></tr>
+        </table>
+    </div>
+
+    <!-- CHINESE -->
+    <div class="box">
+        <h2>CHINESE</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS3PORablb1eL76Hn-VOwYxxMPZuLr5V5DsQA&s" alt="Chinese">
+        <table>
+            <tr><th>Menu</th><th>Full</th><th>Half</th></tr>
+            <tr><td>Noodles</td><td class="price">140</td><td class="price">70</td></tr>
+            <tr><td>Manchurian</td><td class="price">130</td><td class="price">65</td></tr>
+            <tr><td>Fried Rice</td><td class="price">100</td><td class="price">50</td></tr>
+            <tr><td>Hot & Sour Soup</td><td class="price">90</td><td>-</td></tr>
+            <tr><td>Schezwan Chilli</td><td class="price">160</td><td class="price">80</td></tr>
+            <tr><td>Schezwan Noodles</td><td class="price">160</td><td class="price">80</td></tr>
+            <tr><td>Schezwan Fried Rice</td><td class="price">160</td><td class="price">80</td></tr>
+            <tr><td>Chicken Manchow Soup</td><td class="price">170</td><td class="price">90</td></tr>
+        </table>
+    </div>
+
+    <!-- SOUTH INDIAN -->
+    <div class="box">
+        <h2>SOUTH - INDIAN</h2>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxBOklOQD4v4QChxo3sUS95NN34zI037jLgA&s" alt="South Indian">
+        <table>
+            <tr><th>Menu</th><th>Price</th></tr>
+            <tr><td>Plain Dosa</td><td class="price">35</td></tr>
+            <tr><td>Masala Dosa</td><td class="price">45</td></tr>
+            <tr><td>Vada Sambar</td><td class="price">40</td></tr>
+            <tr><td>Idli Sambar</td><td class="price">50</td></tr>
+            <tr><td>Pulihora</td><td class="price">110</td></tr>
+            <tr><td>Uttapa</td><td class="price">70</td></tr>
+            <tr><td>Loni-Spanj Dosa</td><td class="price">60</td></tr>
+            <tr><td>Rasam Rice</td><td class="price">50</td></tr>
+        </table>
+    </div>
+
+</div>
+
+</body>
+</html>
